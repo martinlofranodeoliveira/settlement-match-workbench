@@ -6,6 +6,8 @@ number of pairs, then minimizes the explicit reference/date preference cost.
 It identifies edges present in every optimum, some optima, or no optimum, and
 whether each record can remain unmatched. A representative is illustrative.
 
+[Try the related settlement reconciliation demonstration on LOFRANO Tecnologia (Portuguese)](https://lofranotecnologia.com.br/aplicacoes/conciliacao-de-repasses.html)
+
 [Português](docs/README.pt-BR.md) · [CLI/I/O contract](docs/CLI-IO.md) ·
 [Provenance](ORIGIN.md) · [Third-party notices](THIRD_PARTY.md)
 
